@@ -539,6 +539,35 @@ def build_article(item, site, budget):
     return art
 
 
+def prune(articles, keep_days, max_mb):
+    """Drop old articles and cap file size so news.json stays under GitHub's 100 MB limit.
+    Returns (kept, dropped)."""
+    from datetime import datetime, timezone, timedelta
+    def when(a):
+        for f in ("scraped_date", "published_date"):
+            v = a.get(f)
+            if v:
+                try:
+                    d = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+                    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+                except Exception:
+                    pass
+        return datetime.min.replace(tzinfo=timezone.utc)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=keep_days)
+    kept = [a for a in articles if when(a) >= cutoff] if keep_days > 0 else list(articles)
+    kept.sort(key=when, reverse=True)  # newest first
+    if max_mb > 0:
+        limit, total, out = max_mb * 1024 * 1024, 0, []
+        for a in kept:
+            total += len(json.dumps(a, ensure_ascii=False).encode("utf-8")) + 2
+            if total > limit:
+                break
+            out.append(a)
+        kept = out
+    keep_ids = {a["article_id"] for a in kept}
+    return kept, [a for a in articles if a["article_id"] not in keep_ids]
+
+
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser()
@@ -554,6 +583,8 @@ def main():
     ap.add_argument("--check", action="store_true", help="only test sites, don't fetch articles")
     ap.add_argument("--no-stealth", action="store_true")
     ap.add_argument("--proxy", default=None)
+    ap.add_argument("--keep-days", type=int, default=5, help="drop articles older than this many days (0 = keep all)")
+    ap.add_argument("--max-mb", type=float, default=60, help="cap news.json size in MB (0 = no cap); GitHub's limit is 100")
     ap.add_argument("--clean", action="store_true", help="remove junk entries from news.json and exit")
     ap.add_argument("--test-stealth", default=None, metavar="URL",
                     help="try the Scrapling stealth browser on one URL and print any error")
@@ -574,7 +605,10 @@ def main():
         rej_path = Path("rejected_urls.json")
         rej = set(json.loads(rej_path.read_text(encoding="utf-8"))) if rej_path.exists() else set()
         rej |= {a["article_id"] for a in bad}
-        out.write_text(json.dumps(keep, ensure_ascii=False, indent=2), encoding="utf-8")
+        keep, old = prune(keep, args.keep_days, args.max_mb)
+        rej |= {a["article_id"] for a in old}
+        print(f"Pruned {len(old)} old/oversize articles (keep-days={args.keep_days}, max-mb={args.max_mb})")
+        out.write_text(json.dumps(keep, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         rej_path.write_text(json.dumps(sorted(rej)), encoding="utf-8")
         print(f"Cleaned {out}: kept {len(keep)}, removed {len(bad)} junk entries")
         for src, n in Counter(a["source"] for a in bad).most_common(12):
@@ -642,10 +676,13 @@ def main():
     # Scrape articles
     out = Path(args.output)
     articles = json.loads(out.read_text(encoding="utf-8")) if out.exists() else []
-    seen = {a["article_id"] for a in articles}
     rej_path = Path("rejected_urls.json")
     rejected = set(json.loads(rej_path.read_text(encoding="utf-8"))) if rej_path.exists() else set()
-    seen |= rejected
+    articles, old = prune(articles, args.keep_days, args.max_mb)
+    rejected |= {a["article_id"] for a in old}  # so pruned articles aren't re-added
+    if old:
+        print(f"Pruned {len(old)} old/oversize articles")
+    seen = {a["article_id"] for a in articles} | rejected
     new_count = 0
     for k in ok:
         site, budget, taken, skipped = sites[k], {"left": args.stealth_limit if stealth_available else 0}, 0, 0
@@ -668,9 +705,11 @@ def main():
             print(f"  + {art['title']}{'' if art['full_text_fetched'] else ' (metadata only)'}")
         if skipped:
             print(f"  (skipped {skipped} non-article pages)")
-        out.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
+        out.write_text(json.dumps(articles, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         rej_path.write_text(json.dumps(sorted(rejected)), encoding="utf-8")
 
+    articles, _ = prune(articles, args.keep_days, args.max_mb)
+    out.write_text(json.dumps(articles, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"\nDone. {new_count} new, {len(articles)} total -> {out}")
 
 
