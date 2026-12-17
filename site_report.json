@@ -28,7 +28,7 @@
     "name": "India Today",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 13,
+    "items_found": 14,
     "notes": []
   },
   {
@@ -72,7 +72,7 @@
     "name": "Zee News (Hindi)",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 25,
+    "items_found": 23,
     "notes": []
   },
   {
@@ -120,7 +120,7 @@
     "name": "Deccan Herald",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 15,
+    "items_found": 12,
     "notes": []
   },
   {
@@ -128,7 +128,7 @@
     "name": "Aaj Tak",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 59,
+    "items_found": 58,
     "notes": []
   },
   {
@@ -144,7 +144,7 @@
     "name": "Dainik Bhaskar",
     "status": "ok",
     "via": "feed/fast",
-    "items_found": 59,
+    "items_found": 53,
     "notes": []
   },
   {
@@ -192,7 +192,7 @@
     "name": "Malayala Manorama",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 25,
+    "items_found": 26,
     "notes": []
   },
   {
@@ -232,7 +232,7 @@
     "name": "Gujarat Samachar",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 7,
+    "items_found": 8,
     "notes": []
   },
   {
@@ -526,7 +526,7 @@
     "name": "Times Now",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 24,
+    "items_found": 25,
     "notes": []
   },
   {
@@ -558,7 +558,7 @@
     "name": "Moneycontrol",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 23,
+    "items_found": 24,
     "notes": []
   },
   {
@@ -582,7 +582,7 @@
     "name": "Prajavani",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 8,
+    "items_found": 6,
     "notes": []
   },
   {
@@ -622,7 +622,7 @@
     "name": "MediaOne TV",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 20,
+    "items_found": 19,
     "notes": []
   },
   {
@@ -766,7 +766,7 @@
     "name": "Live Hindustan",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 37,
+    "items_found": 36,
     "notes": [
       "feed blocked (HTTP 503): https://www.livehindustan.com/rss/national/rssfeed.xml"
     ]
@@ -778,7 +778,7 @@
     "via": "latest-page/fast",
     "items_found": 16,
     "notes": [
-      "feed blocked (HTTP Timeout): https://api.patrika.com/rss/india-news"
+      "feed blocked (HTTP 522): https://api.patrika.com/rss/india-news"
     ]
   },
   {
@@ -817,9 +817,9 @@
     "via": null,
     "items_found": 0,
     "notes": [
-      "feed blocked (HTTP 403 + stealth:403): https://www.sify.com/rss2/news/article/category/national",
-      "feed blocked (HTTP 403 + stealth:403): https://www.sify.com/rss2/news/article/category/politics",
-      "latest page blocked (HTTP 403 + stealth:403): https://www.sify.com/news/"
+      "feed blocked (HTTP CertificateVerifyError + stealth:403): https://www.sify.com/rss2/news/article/category/national",
+      "feed blocked (HTTP CertificateVerifyError + stealth:403): https://www.sify.com/rss2/news/article/category/politics",
+      "latest page blocked (HTTP CertificateVerifyError + stealth:403): https://www.sify.com/news/"
     ]
   },
   {
@@ -827,7 +827,7 @@
     "name": "The Telegraph India",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 12,
+    "items_found": 10,
     "notes": []
   },
   {
@@ -843,7 +843,7 @@
     "name": "The Print",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 35,
+    "items_found": 33,
     "notes": [
       "general feed returned no entries (HTTP 200): https://theprint.in/feed/"
     ]
@@ -933,7 +933,7 @@
     "name": "Free Press Journal",
     "status": "ok",
     "via": "general-feed/fast",
-    "items_found": 50,
+    "items_found": 7,
     "notes": []
   },
   {
@@ -941,7 +941,7 @@
     "name": "Maharashtra Times",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 22,
+    "items_found": 23,
     "notes": []
   },
   {
@@ -1032,7 +1032,7 @@
     "name": "News18 Hindi (Nation)",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 35,
+    "items_found": 36,
     "notes": []
   },
   {
@@ -1242,7 +1242,7 @@
     "name": "News18 Kerala",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 35,
+    "items_found": 34,
     "notes": []
   },
   {
@@ -1258,7 +1258,7 @@
     "name": "News18 Bangla",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 22,
+    "items_found": 20,
     "notes": []
   },
   {
@@ -1392,7 +1392,7 @@
     "name": "News18 Uttar Pradesh Uttarakhand",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 54,
+    "items_found": 55,
     "notes": []
   },
   {
@@ -1496,7 +1496,7 @@
     "name": "Vijay Karnataka",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 16,
+    "items_found": 17,
     "notes": []
   },
   {
@@ -1504,7 +1504,7 @@
     "name": "Udayavani",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 25,
+    "items_found": 28,
     "notes": []
   },
   {
