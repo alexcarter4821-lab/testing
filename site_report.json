@@ -12,7 +12,7 @@
     "name": "Times of India",
     "status": "ok",
     "via": "feed/fast",
-    "items_found": 20,
+    "items_found": 19,
     "notes": []
   },
   {
@@ -28,7 +28,7 @@
     "name": "India Today",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 7,
+    "items_found": 13,
     "notes": []
   },
   {
@@ -72,7 +72,7 @@
     "name": "Zee News (Hindi)",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 24,
+    "items_found": 25,
     "notes": []
   },
   {
@@ -120,7 +120,7 @@
     "name": "Deccan Herald",
     "status": "ok",
     "via": "page/stealth",
-    "items_found": 9,
+    "items_found": 6,
     "notes": []
   },
   {
@@ -144,7 +144,7 @@
     "name": "Dainik Bhaskar",
     "status": "ok",
     "via": "feed/fast",
-    "items_found": 56,
+    "items_found": 49,
     "notes": []
   },
   {
@@ -160,7 +160,7 @@
     "name": "Navbharat Times",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 11,
+    "items_found": 10,
     "notes": []
   },
   {
@@ -184,7 +184,7 @@
     "name": "Eenadu",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 39,
+    "items_found": 42,
     "notes": []
   },
   {
@@ -208,7 +208,7 @@
     "name": "Dinamalar",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 15,
+    "items_found": 14,
     "notes": []
   },
   {
@@ -224,7 +224,7 @@
     "name": "Lokmat",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 5,
+    "items_found": 10,
     "notes": []
   },
   {
@@ -250,7 +250,7 @@
     "name": "Zee News (English)",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 21,
+    "items_found": 22,
     "notes": [
       "feed blocked (HTTP 503): https://zeenews.india.com/rss/india-national-news.xml"
     ]
@@ -300,7 +300,7 @@
     "name": "10TV",
     "status": "ok",
     "via": "feed/fast",
-    "items_found": 24,
+    "items_found": 21,
     "notes": []
   },
   {
@@ -308,7 +308,7 @@
     "name": "HMTV",
     "status": "ok",
     "via": "feed/fast",
-    "items_found": 10,
+    "items_found": 13,
     "notes": []
   },
   {
@@ -536,7 +536,7 @@
     "name": "News9",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 15,
+    "items_found": 14,
     "notes": []
   },
   {
@@ -576,7 +576,7 @@
     "name": "V6 News",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 27,
+    "items_found": 28,
     "notes": []
   },
   {
@@ -584,7 +584,7 @@
     "name": "Prajavani",
     "status": "ok",
     "via": "page/stealth",
-    "items_found": 13,
+    "items_found": 10,
     "notes": []
   },
   {
@@ -599,8 +599,8 @@
     "key": "thanthi_tv",
     "name": "Thanthi TV",
     "status": "ok",
-    "via": "page/fast",
-    "items_found": 9,
+    "via": "page/stealth",
+    "items_found": 1,
     "notes": []
   },
   {
@@ -608,7 +608,7 @@
     "name": "Asianet News",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 17,
+    "items_found": 16,
     "notes": []
   },
   {
@@ -632,7 +632,7 @@
     "name": "Reporter TV",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 26,
+    "items_found": 27,
     "notes": []
   },
   {
@@ -658,7 +658,7 @@
     "name": "GSTV",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 23,
+    "items_found": 24,
     "notes": []
   },
   {
@@ -724,7 +724,7 @@
     "name": "Scroll.in",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 5,
+    "items_found": 7,
     "notes": []
   },
   {
@@ -732,7 +732,7 @@
     "name": "The Mooknayak",
     "status": "ok",
     "via": "page/stealth",
-    "items_found": 5,
+    "items_found": 4,
     "notes": []
   },
   {
@@ -772,7 +772,7 @@
     "name": "Live Hindustan",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 37,
+    "items_found": 36,
     "notes": [
       "feed blocked (HTTP 503): https://www.livehindustan.com/rss/national/rssfeed.xml"
     ]
@@ -782,7 +782,7 @@
     "name": "Patrika",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 14,
+    "items_found": 17,
     "notes": [
       "feed blocked (HTTP 522): https://api.patrika.com/rss/india-news"
     ]
@@ -833,7 +833,7 @@
     "name": "The Telegraph India",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 16,
+    "items_found": 11,
     "notes": []
   },
   {
@@ -848,8 +848,8 @@
     "key": "theprint",
     "name": "The Print",
     "status": "ok",
-    "via": "latest-page/stealth",
-    "items_found": 46,
+    "via": "latest-page/fast",
+    "items_found": 35,
     "notes": [
       "general feed returned no entries (HTTP 200): https://theprint.in/feed/"
     ]
@@ -859,7 +859,7 @@
     "name": "The Wire",
     "status": "ok",
     "via": "latest-page/stealth",
-    "items_found": 40,
+    "items_found": 48,
     "notes": [
       "general feed returned no entries (HTTP 200): https://thewire.in/feed",
       "general feed returned no entries (HTTP 200): https://thewire.in/feed/"
@@ -939,7 +939,7 @@
     "name": "Free Press Journal",
     "status": "ok",
     "via": "latest-page/stealth",
-    "items_found": 44,
+    "items_found": 43,
     "notes": [
       "general feed returned no entries (HTTP 200): https://www.freepressjournal.in/stories.rss"
     ]
@@ -949,7 +949,7 @@
     "name": "Maharashtra Times",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 26,
+    "items_found": 27,
     "notes": []
   },
   {
@@ -1016,7 +1016,7 @@
     "name": "The Asian Age",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 18,
+    "items_found": 15,
     "notes": []
   },
   {
@@ -1024,7 +1024,7 @@
     "name": "Deccan Chronicle",
     "status": "ok",
     "via": "general-feed/fast",
-    "items_found": 55,
+    "items_found": 52,
     "notes": []
   },
   {
@@ -1043,7 +1043,7 @@
     "name": "News18 Hindi (Nation)",
     "status": "ok",
     "via": "page/fast",
-    "items_found": 33,
+    "items_found": 31,
     "notes": []
   },
   {
@@ -1051,7 +1051,7 @@
     "name": "DD News",
     "status": "ok",
     "via": "page/stealth",
-    "items_found": 16,
+    "items_found": 17,
     "notes": []
   },
   {
@@ -1059,7 +1059,7 @@
     "name": "India News",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 20,
+    "items_found": 23,
     "notes": []
   },
   {
@@ -1095,7 +1095,7 @@
     "name": "WION",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 16,
+    "items_found": 14,
     "notes": []
   },
   {
@@ -1191,7 +1191,7 @@
     "name": "News18 Kannada",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 18,
+    "items_found": 19,
     "notes": []
   },
   {
@@ -1199,7 +1199,7 @@
     "name": "News18 Tamil Nadu",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 18,
+    "items_found": 19,
     "notes": []
   },
   {
@@ -1261,7 +1261,7 @@
     "name": "Zee 24 Ghanta",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 15,
+    "items_found": 14,
     "notes": []
   },
   {
@@ -1269,16 +1269,18 @@
     "name": "News18 Bangla",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 28,
+    "items_found": 22,
     "notes": []
   },
   {
     "key": "kolkata_tv",
     "name": "Kolkata TV",
-    "status": "ok",
-    "via": "latest-page/fast",
-    "items_found": 20,
-    "notes": []
+    "status": "fail",
+    "via": null,
+    "items_found": 0,
+    "notes": [
+      "latest page blocked (HTTP Timeout + stealth:stealth-error): https://www.kolkatatv.org/"
+    ]
   },
   {
     "key": "cn_news",
@@ -1303,7 +1305,7 @@
     "name": "Zee 24 Taas",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 32,
+    "items_found": 35,
     "notes": []
   },
   {
@@ -1327,7 +1329,7 @@
     "name": "News18 Gujarati",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 22,
+    "items_found": 19,
     "notes": []
   },
   {
@@ -1343,7 +1345,7 @@
     "name": "Kanak News",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 51,
+    "items_found": 53,
     "notes": []
   },
   {
@@ -1351,7 +1353,7 @@
     "name": "News18 Odia",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 12,
+    "items_found": 11,
     "notes": []
   },
   {
@@ -1395,7 +1397,7 @@
     "name": "News18 Rajasthan",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 51,
+    "items_found": 49,
     "notes": []
   },
   {
@@ -1403,7 +1405,7 @@
     "name": "News18 Uttar Pradesh Uttarakhand",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 55,
+    "items_found": 56,
     "notes": []
   },
   {
@@ -1411,7 +1413,7 @@
     "name": "News18 Bihar Jharkhand",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 47,
+    "items_found": 48,
     "notes": []
   },
   {
@@ -1419,7 +1421,7 @@
     "name": "News18 Madhya Pradesh Chhattisgarh",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 54,
+    "items_found": 53,
     "notes": []
   },
   {
@@ -1481,7 +1483,7 @@
     "name": "IBC24",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 28,
+    "items_found": 27,
     "notes": []
   },
   {
@@ -1489,7 +1491,7 @@
     "name": "Bansal News",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 36,
+    "items_found": 41,
     "notes": []
   },
   {
@@ -1507,7 +1509,7 @@
     "name": "Vijay Karnataka",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 23,
+    "items_found": 21,
     "notes": []
   },
   {
@@ -1515,7 +1517,7 @@
     "name": "Udayavani",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 27,
+    "items_found": 23,
     "notes": []
   },
   {
@@ -1534,7 +1536,7 @@
     "name": "United News of India",
     "status": "ok",
     "via": "latest-page/fast",
-    "items_found": 15,
+    "items_found": 13,
     "notes": []
   },
   {
